@@ -8,18 +8,18 @@ class Glassbox < Formula
 
     on_arm do
       url "https://github.com/jacob-adm/glassbox/releases/download/v0.9.0/glassbox-0.9.0-aarch64-apple-darwin.tar.gz"
-      sha256 "a3e510f430cd2d76ac468d041f35634b8c6dc8f3e6d9703bbdc6dc52867f7f5f"
+      sha256 "9aab5b5207cb89b3bec7108747ab0f7fb7bed0d95dda0872d4d480314479c5c0"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/jacob-adm/glassbox/releases/download/v0.9.0/glassbox-0.9.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "cef426a3ecfd1ba602fbf4091454e07a76aeb6d87480007d285310f60f17d172"
+      sha256 "731dfa78c1c7e8d56a48b4dd17845e055a630bb048ad7fa0c3de5907648e4e04"
     end
     on_intel do
       url "https://github.com/jacob-adm/glassbox/releases/download/v0.9.0/glassbox-0.9.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "1b7b1197184fc2d02627bcf5b1c9d55ad987a59a8a3fef629f13970d94bf2edc"
+      sha256 "5b88aea4cae45fa0f8fc1d09b1e7a014e21f03e5fa57270e737556d7e66a1e07"
     end
   end
 
