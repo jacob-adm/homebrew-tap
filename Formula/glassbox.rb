@@ -7,19 +7,19 @@ class Glassbox < Formula
     depends_on arch: :arm64
 
     on_arm do
-      url "https://github.com/jacob-adm/glassbox/releases/download/v0.9.0/glassbox-0.9.0-aarch64-apple-darwin.tar.gz"
-      sha256 "9aab5b5207cb89b3bec7108747ab0f7fb7bed0d95dda0872d4d480314479c5c0"
+      url "https://github.com/jacob-adm/glassbox/releases/download/v0.10.0/glassbox-0.10.0-aarch64-apple-darwin.tar.gz"
+      sha256 "1d3805629d1d6f2d2b8209477139c680c567ef47ccb4a0f706ef290d1c440f9c"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/jacob-adm/glassbox/releases/download/v0.9.0/glassbox-0.9.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "731dfa78c1c7e8d56a48b4dd17845e055a630bb048ad7fa0c3de5907648e4e04"
+      url "https://github.com/jacob-adm/glassbox/releases/download/v0.10.0/glassbox-0.10.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "8801ca1dce570507c0e2bc420f9c8df2882ddfebc24b1b74966d0403a724f0cc"
     end
     on_intel do
-      url "https://github.com/jacob-adm/glassbox/releases/download/v0.9.0/glassbox-0.9.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "5b88aea4cae45fa0f8fc1d09b1e7a014e21f03e5fa57270e737556d7e66a1e07"
+      url "https://github.com/jacob-adm/glassbox/releases/download/v0.10.0/glassbox-0.10.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "66340ea0a5ac5b4b344cfea5296f889584769d512f618768e7f8dfab434f891e"
     end
   end
 
