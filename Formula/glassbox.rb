@@ -7,19 +7,19 @@ class Glassbox < Formula
     depends_on arch: :arm64
 
     on_arm do
-      url "https://github.com/jacob-adm/glassbox/releases/download/v0.12.0/glassbox-0.12.0-aarch64-apple-darwin.tar.gz"
-      sha256 "0de134313c026e5075001fbda1d2465cc2646ef5037cc0f46267e2c3c847ab0e"
+      url "https://github.com/jacob-adm/glassbox/releases/download/v0.12.2/glassbox-0.12.2-aarch64-apple-darwin.tar.gz"
+      sha256 "bfffcf8a2e3e6aa84c275286f6cf6ef8538d291a4af9fe74ce76e7e99bcae689"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/jacob-adm/glassbox/releases/download/v0.12.0/glassbox-0.12.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "cf2416b784958bed26b4f89952bec63bf93021f785f0522f00710a90e98178a7"
+      url "https://github.com/jacob-adm/glassbox/releases/download/v0.12.2/glassbox-0.12.2-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "49eace9abfbe8c1ae6a6f745fcbd9f356c58d2eb85f41e176ffa259c04ede08c"
     end
     on_intel do
-      url "https://github.com/jacob-adm/glassbox/releases/download/v0.12.0/glassbox-0.12.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "65b541e1077c37288605238efa2320d91366b231a02b7b5cb839486df9ed99ea"
+      url "https://github.com/jacob-adm/glassbox/releases/download/v0.12.2/glassbox-0.12.2-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "17fe64d9c375c8ff7a7ea4d4fed9a7be639a119b64d5e520a4a8a946e8a41ec6"
     end
   end
 
@@ -37,6 +37,8 @@ class Glassbox < Formula
     # A folder named as off limits can be read here: a finding, exit 1.
     denied = shell_output("#{bin}/glassbox workload --deny #{testpath}", 1)
     assert_match "#{testpath} can be reached", denied
+    ENV["DB_PASS"] = "Xk29fjq81mz"
+    assert_match "DB_PASS looks like a secret", shell_output("#{bin}/glassbox workload", 1)
     (testpath/"t.jsonl").write "{\"type\":\"assistant\",\"message\":{\"content\":[]}}\n"
     system bin/"glassbox", "watch", testpath/"t.jsonl", "--once", "--home", testpath
   end
